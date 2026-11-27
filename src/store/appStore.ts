@@ -166,18 +166,12 @@ export class AppStore {
   }
 
   private updateGroup(groupId: string, updater: (group: Group) => Group): void {
-    let found = false;
-    const nextGroups = this.state.groups.map((group) => {
-      if (group.id !== groupId) {
-        return group;
-      }
-      found = true;
-      return updater(group);
-    });
-
-    if (!found) {
+    const existing = this.getGroupById(groupId);
+    if (!existing) {
       throw new DomainError('GROUP_NOT_FOUND', `Группа "${groupId}" не найдена`);
     }
+    const updated = updater(existing);
+    const nextGroups = this.state.groups.map((group) => (group.id === groupId ? updated : group));
     this.commit(nextGroups);
   }
 
