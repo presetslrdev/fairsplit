@@ -47,7 +47,7 @@ export class AppStore {
 
   createGroup(name: string, currency: string, memberNames: readonly string[]): Group {
     const cleanName = name.trim();
-    const cleanCurrency = currency.trim().toUpperCase() || 'RUB';
+    const cleanCurrency = currency.trim().toUpperCase() || 'USD';
     if (!cleanName) {
       throw new DomainError('INVALID_GROUP', 'Название группы не может быть пустым');
     }

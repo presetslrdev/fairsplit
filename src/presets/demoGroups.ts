@@ -3,7 +3,7 @@ import type { Group } from '../domain/types';
 export const DEMO_TRIP_PRESET: Group = {
   id: 'preset_sochi_trip',
   name: 'Поездка в Сочи',
-  currency: 'RUB',
+  currency: 'USD',
   createdAt: '2026-11-20T09:00:00.000Z',
   members: [
     { id: 'u_denis', name: 'Денис' },
@@ -14,7 +14,7 @@ export const DEMO_TRIP_PRESET: Group = {
     {
       id: 'exp_hotel',
       title: 'Апартаменты (3 ночи)',
-      amountCents: 1800000,
+      amountCents: 18000,
       paidBy: 'u_denis',
       createdAt: '2026-11-20T14:00:00.000Z',
       split: {
@@ -25,7 +25,7 @@ export const DEMO_TRIP_PRESET: Group = {
     {
       id: 'exp_taxi',
       title: 'Трансфер из аэропорта',
-      amountCents: 240000,
+      amountCents: 2400,
       paidBy: 'u_partner',
       createdAt: '2026-11-20T16:30:00.000Z',
       split: {
@@ -36,7 +36,7 @@ export const DEMO_TRIP_PRESET: Group = {
     {
       id: 'exp_dinner',
       title: 'Ужин в кафе',
-      amountCents: 450000,
+      amountCents: 4500,
       paidBy: 'u_ivan',
       createdAt: '2026-11-21T20:15:00.000Z',
       split: {
