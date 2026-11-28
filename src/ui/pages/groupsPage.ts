@@ -13,7 +13,7 @@ export function renderGroupsPage(store: AppStore): HTMLElement {
   });
   const currencyInput = el('input', {
     className: 'input',
-    attrs: { value: 'RUB', maxlength: '6', placeholder: 'RUB' },
+    attrs: { value: 'USD', maxlength: '6', placeholder: 'USD' },
   });
   const membersInput = el('input', {
     className: 'input',
