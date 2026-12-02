@@ -11,22 +11,13 @@ interface TeamMemberInfo {
 const TEAM_MEMBERS: readonly TeamMemberInfo[] = [
   {
     name: 'Денис Есис',
-    github: '@denisesis',
-    role: 'Domain Logic, Architecture & Testing',
+    github: '@presetslrdev',
+    role: 'Fullstack / Frontend Engineer (Solo)',
     contributions: [
       'Проектирование слоистой архитектуры и строгой TypeScript-модели (деньги в целых копейках)',
       'Реализация calculateExpenseShares (equal / exact / shares) и алгоритма simplifyDebts',
       'Версионированный localStorage-адаптер, JSON-валидация и unit-тесты на Vitest',
-    ],
-  },
-  {
-    name: 'Напарник команды',
-    github: '@teammate-github',
-    role: 'SPA Router, Store & UI',
-    contributions: [
-      'Реализация типизированного Pub/Sub Store и hash-роутера',
-      'XSS-безопасный DOM-слой, дизайн-токены и адаптивная вёрстка',
-      'Экран групп, форма добавления расходов и визуализация графа взаиморасчётов',
+      'Реализация типизированного Pub/Sub Store, hash-роутера и XSS-безопасного DOM-слоя',
     ],
   },
 ];
